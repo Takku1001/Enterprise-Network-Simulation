@@ -1,0 +1,16 @@
+# Cisco Packet Tracer
+*.pkt.bak
+*.pka.bak
+*~
+*.tmp
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+
+# OS cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
